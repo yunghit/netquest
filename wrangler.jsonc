@@ -9,6 +9,7 @@
     "run_worker_first": ["/api/*"]
   },
   "vars": {
+    "FIREBASE_PROJECT_ID": "netquest-d52f0",
     "GEMINI_MODELS": "gemini-2.5-flash-lite,gemini-2.5-flash"
-  }
+  },
 }
